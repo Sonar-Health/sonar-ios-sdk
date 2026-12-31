@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SonarSDK",
-            url: "https://github.com/Sonar-Health/sonar-ios-sdk/releases/download/0.1.8/SonarSDK.xcframework.zip",
-            checksum: "28db4d1591743be185bb0a44935d1b11ebc36098416df4367e70849c3c98f0a7"
+            url: "https://github.com/Sonar-Health/sonar-ios-sdk/releases/download/0.1.9/SonarSDK.xcframework.zip",
+            checksum: "66fd5a28b70ad6ed72ae3855c3cc0047bc571e5ea9b63a3c08f0473d0b704eea"
         ),
     ]
 )
